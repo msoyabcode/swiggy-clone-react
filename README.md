@@ -1,37 +1,20 @@
-# Swiggy Clone (React)
+# Food Delivery UI (Learning Project)
 
-A Swiggy UI clone built using **React** and **Tailwind CSS**.  
-This project focuses on creating a clean, modern, and responsive frontend similar to Swiggy.
+This is a Swiggy-inspired food delivery UI built using React and Tailwind CSS.
+The project was created for learning purposes by following a tutorial and
+implementing the concepts independently.
 
-🚧 **Status:** Work in Progress
+## Features
+- Restaurant cards with API data
+- Image hover animations
+- Horizontal scrolling
+- Responsive UI
+- Reusable components
 
----
-
-## 🔥 Features Implemented
-
-- Header with Swiggy-style layout
-- Location selector UI
-- Sidebar menu with overlay
-- Smooth open/close animations
-- Click outside to close sidebar
-- Responsive layout (in progress)
-
----
-
-## 🛠️ Tech Stack
-
-- React JS
+## Tech Stack
+- React
 - Tailwind CSS
-- JavaScript (ES6+)
-- React Icons
+- JavaScript
 
-
-## 📂 Project Structure
-
-```text
-src/
-│── components/
-│   └── Header.jsx
-│── assets/
-│── App.jsx
-│── main.jsx
+## Note
+This project is for educational purposes only.
